@@ -1,0 +1,41 @@
+# Commands:
+
+## Data exchange
+
+PC have to send to  the device command with #0D at the end of command.
+
+And the device will send the response
+
+## Get info
+command "I"
+
+response "i 11111111 7798V3.4<NUL><CR>"
+
+where:
+
+11111111 - Datalogger identifier
+
+7798V3.4 - device version
+
+
+## Get Memory Statistics
+
+command "M"
+
+response "m 6942 10 C 1a9f 51a6<CR>"
+
+6942 - measurements in memory
+
+10 - delay between measurements in seconds (samples rate)
+
+C - ? (i have never seen another value)
+
+1a9f 51a6 - number of seconds from 2000 year (in hex)
+
+## Set sampling (measurements) rate
+
+command "S 10"
+
+response "m 6942 10 C 1a9f 51a6<CR>"
+
+response as in the previous command

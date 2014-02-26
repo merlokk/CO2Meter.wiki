@@ -9,9 +9,9 @@ PC have to send to  the device command with #0D at the end of command.
 And the device will send the response
 
 ## Get info
-command "I"
+**command** "I"
 
-response "i 11111111 7798V3.4<NUL><CR>"
+**response** "i 11111111 7798V3.4<NUL><CR>"
 
 where:
 
@@ -22,9 +22,9 @@ where:
 
 ## Get Memory Statistics
 
-command "M"
+**command** "M"
 
-response "m 6942 10 C 1a9f 51a6<CR>"
+**response** "m 6942 10 C 1a9f 51a6<CR>"
 
 6942 - measurements in memory
 
@@ -36,17 +36,17 @@ C - ? (i have never seen another value)
 
 ## Set sampling (measurements) rate
 
-command "S 10"
+**command** "S 10"
 
-response "m 6942 10 C 1a9f 51a6<CR>"
+**response** "m 6942 10 C 1a9f 51a6<CR>"
 
 response as in the previous command
 
 ## Download recorded data
 
-command "D"
+**command** "D"
 
-response 
+**response** 
 
 "m 6942 10 C 1a9f 51a6<CR>"
 
@@ -63,12 +63,12 @@ Response d - "temperature, co2 level, humidity"
 
 ## Set date and time
 
-command "C 446565958"
+**command** "C 446565958"
 
 where 
 
 446565958 - number of seconds from 1 jan 2000.
 
-response ">" (OK)
+**response** ">" (OK)
 
 

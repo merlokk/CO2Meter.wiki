@@ -71,4 +71,11 @@ where
 
 **response** ">" (OK)
 
+## Unknown commands
+
+A, L, Q, R
+
+We don't know what they do(
+
+
 

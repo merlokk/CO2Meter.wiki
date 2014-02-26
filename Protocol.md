@@ -39,3 +39,34 @@ command "S 10"
 response "m 6942 10 C 1a9f 51a6<CR>"
 
 response as in the previous command
+
+## Download recorded data
+
+command "D"
+
+response 
+
+"m 6942 10 C 1a9f 51a6<CR>"
+
+"d 261 697 701"
+
+"d 261 697 701"
+
+.....
+
+Response m - as in the get memory statistic command
+
+Response d - "temperature, co2 level, humidity"
+
+
+## Set date and time
+
+command "C 446565958"
+
+where 
+
+446565958 - number of seconds from 1 jan 2000.
+
+response ">" (OK)
+
+

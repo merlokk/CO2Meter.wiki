@@ -2,6 +2,8 @@
 
 ## Data exchange
 
+Port settings: 9600bps 8N1.
+
 PC have to send to  the device command with #0D at the end of command.
 
 And the device will send the response

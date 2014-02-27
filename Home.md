@@ -1,8 +1,10 @@
-Welcome to the CO2Meter wiki!
+Welcome to the CO2Meter for AZ 7798 datalogger wiki!
+
+**Protocol [here](https://github.com/merlokk/CO2Meter/wiki/Protocol)**
+
+**Manufacturer [here](http://www.az-instrument.com.tw/en/productsinfo/189.html)**
 
 # 7798 CO2 datalogger
-
-Protocol [here](https://github.com/merlokk/CO2Meter/wiki/Protocol)
 
 ![AZ 7798](http://www.az-instrument.com.tw/upload/products/images/small/1282714006298178.jpg)
 

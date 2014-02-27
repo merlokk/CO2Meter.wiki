@@ -19,6 +19,19 @@ where:
 
 7798V3.4 - device version
 
+## Set datalogger identifier
+
+**command** "J 11111111 1"
+
+where:
+
+11111111 - identifier
+
+1 - constant (not known)
+
+**response** "i 11111111 7798V3.4<NUL><CR>"
+
+as the command "I"
 
 ## Get Memory Statistics
 

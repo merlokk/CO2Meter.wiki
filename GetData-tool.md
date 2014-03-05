@@ -1,4 +1,8 @@
-getdata7798.exe
+**Tool getdata7798.exe**
+
+**Releases [here](https://github.com/merlokk/CO2Meter/releases/)**
+
+**Last release (05.03.2014) [here](https://github.com/merlokk/CO2Meter/releases/tag/1.0)**
 
 command line parameters:
 

@@ -84,6 +84,19 @@ where
 
 **response** ">" (OK)
 
+## Get current measurement values
+
+**command** ":"
+
+**response** ": T20.4C:C1753ppm:H47.5%<CR>" 
+
+T20.4C - current temperature
+
+C1753ppm - current co2 level
+
+H47.5% - current humidity
+
+
 ## Unknown commands
 
 A, L, Q, R

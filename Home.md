@@ -6,6 +6,8 @@ Welcome to the CO2Meter for AZ 7798 datalogger wiki!
 
 **Tool for getting data from datalogger [here](https://github.com/merlokk/CO2Meter/wiki/GetData-tool)**
 
+**Tool for getting data from datalogger and posting it into google spreadsheet [here](https://github.com/merlokk/CO2Meter/wiki/Online-data-logger)**
+
 # 7798 CO2 datalogger
 
 ![AZ 7798](http://www.az-instrument.com.tw/upload/products/images/small/1282714006298178.jpg)

@@ -73,6 +73,7 @@ Response m - as in the get memory statistic command
 
 Response d - "temperature, co2 level, humidity"
 
+It takes 2 min 15 sec to download full log of data (5333 measurements)
 
 ## Set date and time
 

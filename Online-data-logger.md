@@ -4,7 +4,7 @@ Program intended to download current measurements (every 1 minute) from AZ 7798 
 
 **Releases [here](https://github.com/merlokk/CO2Meter/releases/)**
 
-**Last release (29.10.2014) [here](https://github.com/merlokk/CO2Meter/releases/tag/0.99)**
+**Last release (17.06.2015) [here](https://github.com/merlokk/CO2Meter/releases/tag/Release)**
 
 The program need to have Google client ID and Google client secret. It can be obtained from [Google developers console](https://console.developers.google.com/project)
 

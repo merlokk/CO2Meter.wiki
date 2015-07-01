@@ -15,3 +15,7 @@ Then publish script by _"Publish..."/"Deploy as web app"_. With needed parameter
 **Execute the app as:** me
 
 **Who has access to the app:** anyone even anonymous
+
+Screenshot with working viewer:
+
+[[GoogleViewer.png]]

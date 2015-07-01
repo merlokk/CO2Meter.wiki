@@ -8,7 +8,7 @@ Welcome to the CO2Meter for AZ 7798 datalogger wiki!
 
 **Tool for getting data from datalogger and posting it into google spreadsheet [here](https://github.com/merlokk/CO2Meter/wiki/Online-data-logger)**
 
-**Script for showing current measurements via web. Based on [google script](https://script.google.com). [here](https://github.com/merlokk/CO2Meter/wiki/Google-data-viewer)**
+**Script for showing current measurements via web [here](https://github.com/merlokk/CO2Meter/wiki/Google-data-viewer)**. Based on [google script](https://script.google.com). 
 
 # 7798 CO2 datalogger
 
